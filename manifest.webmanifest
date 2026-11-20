@@ -1,0 +1,21 @@
+{
+  "name": "ConectaOT",
+  "short_name": "ConectaOT",
+  "description": "Automação industrial, dados de máquina e soluções digitais.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0B132B",
+  "theme_color": "#0B132B",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "/brand/app-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/brand/app-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/brand/app-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Indústria", "url": "/industria"},
+    {"name": "Digital", "url": "/digital"},
+    {"name": "Falar no WhatsApp", "url": "https://wa.me/5549991208836"}
+  ]
+}

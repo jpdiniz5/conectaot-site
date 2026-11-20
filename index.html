@@ -19,6 +19,11 @@
 <meta property="og:url" content="https://www.conectaot.com.br/">
 <meta name="robots" content="index,follow">
 <link rel="icon" href="brand/conectaot-icone.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/brand/app-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ConectaOT">
+<meta name="mobile-web-app-capable" content="yes">
 <script>var t='dark';try{t=localStorage.getItem('cot-theme')||'dark'}catch(e){}document.documentElement.setAttribute('data-theme',t)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ConectaOT","url":"https://www.conectaot.com.br/","email":"contato@conectaot.com.br","telephone":"+55-49-99120-8836","areaServed":[{"@type":"City","name":"Caçador"},{"@type":"State","name":"Santa Catarina"},{"@type":"Country","name":"Brasil"}],"address":{"@type":"PostalAddress","addressLocality":"Caçador","addressRegion":"SC","addressCountry":"BR"},"description":"Automação industrial, programação de CLP, supervisórios web, coleta de dados de máquinas, visão computacional e aplicativos.","knowsAbout":["Siemens TIA Portal","Beckhoff TwinCAT 3","Rockwell Studio 5000","CODESYS","Supervisório","IIoT","Visão computacional"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -618,8 +623,8 @@ section{content-visibility:visible}
     <a class="door glass" href="digital.html">
       <figure><img src="img/projetos/manejo.webp?v=5" alt="Telas do app Manejo Florestal" loading="eager" style="object-position:center"></figure>
       <div class="in"><small>Digital</small><h2>Páginas, agendamento e sistemas</h2>
-        <p>Para profissionais e empresas que querem ser encontrados, atender melhor e sair da planilha.</p>
-        <ul><li>Landing pages exclusivas</li><li>Agendamento online com lembrete no WhatsApp</li><li>Sistemas web e apps próprios</li></ul>
+        <p>Para profissionais e empresas que querem ser encontrados, atender melhor e trocar o papel e a planilha pelo digital.</p>
+        <ul><li>Tiramos sua empresa do papel: documentos, apontamentos e checklists no celular</li><li>Landing pages exclusivas</li><li>Agendamento online com lembrete no WhatsApp</li><li>Sistemas web e apps próprios</li></ul>
         <span class="go">Conhecer a área Digital →</span></div></a>
   </div>
 </div></section>
@@ -723,5 +728,6 @@ t=setInterval(()=>{if(sl.closest('.hcar-slide')?.classList.contains('on'))set((i
 
 
 
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));</script>
 </body>
 </html>
