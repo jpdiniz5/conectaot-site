@@ -605,6 +605,17 @@ section{content-visibility:visible}
 .pdet[open] summary::before{content:"−"}
 .pdet .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
 @media (max-width:620px){.pdet .cd-grid{grid-template-columns:1fr}}
+.pdet-btn{all:unset;cursor:pointer;font-weight:600;color:var(--accent);display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.pdet-btn::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid currentColor}
+.pdet-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+dialog.pmodal{border:1px solid var(--hair);border-radius:18px;padding:0;max-width:960px;width:calc(100% - 32px);max-height:88vh;background:var(--bg,#0B132B);color:var(--ink)}
+dialog.pmodal::backdrop{background:#0b132bcc;backdrop-filter:blur(3px)}
+.pm-h{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--hair);background:inherit}
+.pm-h h3{margin:0;font-size:20px}.pm-h small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.pm-x{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:20px;border:1px solid var(--hair)}
+.pm-b{padding:20px 22px;overflow:auto}.pm-b .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:620px){.pm-b .cd-grid{grid-template-columns:1fr}}
+dialog.pmodal[open]{animation:pmIn .25s ease}@keyframes pmIn{from{opacity:0;transform:translateY(12px)}}
 </style>
 </head>
 <body>
@@ -752,7 +763,7 @@ section{content-visibility:visible}
         <p class="project-price">A partir de <strong>R$ 24,90</strong><span>/mês</span></p>
         <p class="quote">Talhões no mapa, medições offline e alertas de poda e desbaste, com marketplace de viveiros.</p>
         <div class="meter"><div class="meter-h"><span>Stack</span><span>PWA · mapas · offline</span></div><div class="tr"><i style="width:100%"></i></div></div>
-        <details class="pdet"><summary>Ver detalhes técnicos</summary><div class="cd-grid"><div><h4>Funções</h4><ul><li>Cadastro de talhões no mapa com espécie, idade, área e regime</li><li>Medições de campo offline, com sincronização quando houver sinal</li><li>Alertas de poda, desbaste e corte conforme o regime</li><li>Previsão do tempo por propriedade com alertas de geada, chuva e incêndio</li><li>Marketplace de viveiros, serviços e insumos</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Histórico de medições e atividades por talhão</li><li>Controle de gastos por talhão e por categoria</li><li>Lançamento de gastos também pelo WhatsApp</li></ul></div><div><h4>Componentes</h4><ul><li>App web instalável (PWA) para celular e computador</li><li>Mapa de satélite com GPS da propriedade</li><li>Painel administrativo da equipe</li></ul></div><div><h4>Rede e integração</h4><ul><li>Funciona offline no campo</li><li>Banco de dados em nuvem com contas e equipes</li><li>Integração com WhatsApp e previsão do tempo</li></ul></div></div></details>
+        <div class="pdet"><button type="button" class="pdet-btn">Ver detalhes técnicos</button><template><div class="cd-grid"><div><h4>Funções</h4><ul><li>Cadastro de talhões no mapa com espécie, idade, área e regime</li><li>Medições de campo offline, com sincronização quando houver sinal</li><li>Alertas de poda, desbaste e corte conforme o regime</li><li>Previsão do tempo por propriedade com alertas de geada, chuva e incêndio</li><li>Marketplace de viveiros, serviços e insumos</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Histórico de medições e atividades por talhão</li><li>Controle de gastos por talhão e por categoria</li><li>Lançamento de gastos também pelo WhatsApp</li></ul></div><div><h4>Componentes</h4><ul><li>App web instalável (PWA) para celular e computador</li><li>Mapa de satélite com GPS da propriedade</li><li>Painel administrativo da equipe</li></ul></div><div><h4>Rede e integração</h4><ul><li>Funciona offline no campo</li><li>Banco de dados em nuvem com contas e equipes</li><li>Integração com WhatsApp e previsão do tempo</li></ul></div></div></template></div>
         <div class="proj-foot"><span>manejo.conectaot.com.br</span><a class="pill pill-glass" href="https://manejo.conectaot.com.br" target="_blank" rel="noopener">Abrir app ↗</a></div>
       </article>
       <article class="proj glass" data-cat="soft">
@@ -762,7 +773,7 @@ section{content-visibility:visible}
         <p class="project-price">A partir de <strong>R$ 129</strong><span>/mês</span></p>
         <p class="quote">Agendamento online pelo navegador do celular, sem instalar app: confirmação e lembretes por WhatsApp e e-mail, fila de espera e painel da clínica em tempo real, com LGPD desde o início.</p>
         <div class="meter"><div class="meter-h"><span>Status</span><span>protótipo de telas</span></div><div class="tr"><i style="width:20%"></i></div></div>
-        <details class="pdet"><summary>Ver detalhes técnicos</summary><div class="cd-grid"><div><h4>Funções</h4><ul><li>Agendamento online pelo paciente, sem precisar ligar</li><li>Agenda por profissional, sala e tipo de atendimento</li><li>Confirmação e lembrete automáticos</li><li>Painel da clínica com a agenda do dia</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Histórico de atendimentos por paciente</li><li>Registro de faltas e remarcações</li><li>Relatórios de ocupação da agenda</li></ul></div><div><h4>Componentes</h4><ul><li>Página de agendamento para o paciente</li><li>Painel administrativo da clínica</li><li>Funciona no navegador do celular e do computador</li></ul></div><div><h4>Rede e integração</h4><ul><li>Lembretes por WhatsApp e e-mail</li><li>Dados em nuvem com acesso seguro</li><li>Adequado à LGPD</li></ul></div></div></details>
+        <div class="pdet"><button type="button" class="pdet-btn">Ver detalhes técnicos</button><template><div class="cd-grid"><div><h4>Funções</h4><ul><li>Agendamento online pelo paciente, sem precisar ligar</li><li>Agenda por profissional, sala e tipo de atendimento</li><li>Confirmação e lembrete automáticos</li><li>Painel da clínica com a agenda do dia</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Histórico de atendimentos por paciente</li><li>Registro de faltas e remarcações</li><li>Relatórios de ocupação da agenda</li></ul></div><div><h4>Componentes</h4><ul><li>Página de agendamento para o paciente</li><li>Painel administrativo da clínica</li><li>Funciona no navegador do celular e do computador</li></ul></div><div><h4>Rede e integração</h4><ul><li>Lembretes por WhatsApp e e-mail</li><li>Dados em nuvem com acesso seguro</li><li>Adequado à LGPD</li></ul></div></div></template></div>
         <div class="proj-foot"><span>Web responsivo · WhatsApp · e-mail</span></div>
       </article>
     </div>
@@ -943,5 +954,11 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 els.forEach(el=>{const sib=[...el.parentElement.children].indexOf(el);el.style.transitionDelay=Math.min(sib,5)*70+'ms';el.classList.add('rv');io.observe(el)})})();
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));</script>
+<dialog class="pmodal" id="pmodal" aria-labelledby="pmT"><div class="pm-h"><div><h3 id="pmT"></h3><small>O que o sistema faz, por dentro</small></div><button type="button" class="pm-x" aria-label="Fechar">×</button></div><div class="pm-b"></div></dialog>
+<script>
+(()=>{const d=document.getElementById('pmodal');if(!d)return;const b=d.querySelector('.pm-b'),t=d.querySelector('#pmT');
+document.querySelectorAll('.pdet-btn').forEach(btn=>btn.addEventListener('click',()=>{const card=btn.closest('.proj');t.textContent=card.querySelector('h3').textContent;b.innerHTML='';b.append(btn.nextElementSibling.content.cloneNode(true));d.showModal()}));
+d.querySelector('.pm-x').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});})();
+</script>
 </body>
 </html>
