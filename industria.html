@@ -611,7 +611,7 @@ section{content-visibility:visible}
 .pdet .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
 @media (max-width:620px){.pdet .cd-grid{grid-template-columns:1fr}}
 .pdet-btn{all:unset;cursor:pointer;font-weight:600;color:var(--accent);display:inline-flex;align-items:center;gap:8px;font-size:14px}
-.pdet-btn::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid currentColor}
+.pdet-btn::before{content:"";flex:none;width:20px;height:20px;box-sizing:border-box;border-radius:50%;border:1.5px solid currentColor;background:linear-gradient(currentColor,currentColor) center/9px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 9px no-repeat}
 .pdet-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 dialog.pmodal{border:1px solid var(--hair);border-radius:18px;padding:0;max-width:960px;width:calc(100% - 32px);max-height:88vh;background:var(--bg,#0B132B);color:var(--ink)}
 dialog.pmodal::backdrop{background:#0b132bcc;backdrop-filter:blur(3px)}
