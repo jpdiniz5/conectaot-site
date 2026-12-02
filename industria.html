@@ -604,6 +604,12 @@ section{content-visibility:visible}
 .cd-grid h4{font-size:15px;color:var(--accent);margin:0 0 8px;letter-spacing:.02em}
 .cd-grid ul{margin:0;padding-left:16px;font-size:13.5px;line-height:1.55;color:var(--muted)}.cd-grid li{margin-bottom:6px}
 @media (max-width:1000px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:620px){.cd-grid{grid-template-columns:1fr}}
+.pdet{margin-top:4px;border-top:1px solid var(--hair);padding-top:10px}
+.pdet summary{cursor:pointer;font-weight:600;color:var(--accent);list-style:none;display:flex;align-items:center;gap:8px;font-size:14px}
+.pdet summary::-webkit-details-marker{display:none}.pdet summary::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid currentColor;font-size:14px;line-height:1}
+.pdet[open] summary::before{content:"−"}
+.pdet .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:14px}
+@media (max-width:620px){.pdet .cd-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -752,6 +758,7 @@ section{content-visibility:visible}
         <span class="tagline">Batelada com rastreabilidade</span>
         <p class="quote">Automação completa da batedeira de cola: dosagem por pesagem, mistura com controle de velocidade, transferência para os reservatórios e registro de cada batelada, operada por IHM touch de 7".</p>
         <div class="meter"><div class="meter-h"><span>Stack</span><span>CLP · IHM 7" · balança · inversores</span></div><div class="tr"><i style="width:100%"></i></div></div>
+        <details class="pdet"><summary>Ver detalhes técnicos</summary><div class="cd-grid"><div><h4>Funções</h4><ul><li>Batelada por receita: resina, água e trigo em kg, tempo de mistura e velocidades de dispersão e mistura</li><li>Modos manual, semiautomático e automático, com dosagem manual limitada pela receita</li><li>Dosagem por pesagem com aproximação e pré-corte por ingrediente, reduzindo o desvio</li><li>Agitador com velocidade de dispersão no carregamento e de mistura no tempo definido</li><li>Descarga e transferência para dois reservatórios, com bombas para as passadeiras</li><li>Tara, esvaziar batedeira e confirmação do operador nas etapas críticas</li><li>Até 10 receitas editáveis na IHM, com versão e data de alteração</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Registro de cada batelada na CPU: número, receita e versão, início, término e modo</li><li>Previsto × registrado de cada ingrediente e tempo de mistura previsto × real</li><li>Destino da transferência e resultado: concluída, interrompida ou falha</li><li>Ocorrências do ciclo: desvio de dosagem, retomada, queda de energia, intervenção manual e etapa pulada</li><li>Últimas 50 bateladas na própria IHM, sem depender de PC ou servidor</li><li>Queda de energia: a batelada fica guardada e a IHM oferece retomar só o que faltava</li><li>Histórico de alarmes com reconhecimento e usuários com níveis de acesso</li></ul></div><div><h4>Componentes</h4><ul><li>CLP de linha industrial programado em SCL e LAD</li><li>IHM touch de 7" com 800 × 480 px</li><li>Balança da batedeira com sinal 4-20 mA</li><li>5 inversores de frequência: batedeira, rosca de trigo, bomba de transferência e 2 agitadores de reservatório</li><li>Válvulas solenoides de resina e água, rosca e vibrador de trigo</li><li>Painel com emergência, seletor e botões de início, passa estágio e manuais</li></ul></div><div><h4>Rede e integração</h4><ul><li>Ethernet industrial entre CLP e IHM</li><li>Modbus RTU com os inversores: referência de velocidade, corrente e diagnóstico</li><li>Status real dos motores pelo inversor, separando comandado de confirmado na IHM</li><li>Ponte para supervisório web e banco de dados, para acompanhar pelo navegador</li><li>Simulação offline completa para testar receitas e telas antes da partida</li><li>Documentação: memorial, especificação funcional e manual do usuário</li></ul></div></div></details>
         <div class="proj-foot"><span>Pronto para instalar</span><a href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT!%20Quero%20conhecer%20o%20ConectaOT%20Cola." target="_blank" rel="noopener">Pedir demonstração ↗</a></div>
       </article>
       <article class="proj glass" data-cat="sup soft">
@@ -760,50 +767,12 @@ section{content-visibility:visible}
         <span class="tagline">Pronto para instalar</span>
         <p class="quote">Temperatura, pressão e receita de cada tanque em tempo real, histórico de todos os ciclos e o motivo de cada cancelamento, no navegador e no celular.</p>
         <div class="meter"><div class="meter-h"><span>Stack</span><span>CLP · web · API · banco de dados</span></div><div class="tr"><i style="width:100%"></i></div></div>
+        <details class="pdet"><summary>Ver detalhes técnicos</summary><div class="cd-grid"><div><h4>Funções</h4><ul><li>Temperatura, pressão de entrada e saída e etapa de cada tanque em tempo real</li><li>Receitas de cozimento por tipo de tora, com tempo e temperatura</li><li>Status de cada tanque: em curso, concluído ou cancelado</li><li>Painel de cadastro e ajuste de receitas pelo navegador</li></ul></div><div><h4>Rastreabilidade</h4><ul><li>Registro de cada ciclo: tanque, turno, peso, etiqueta, receita e operador</li><li>Início, término e duração, com temperatura inicial, média e final</li><li>Motivo de cada cancelamento (parada mecânica, falta de toras etc.)</li><li>Histórico completo filtrável por tanque e por resultado</li></ul></div><div><h4>Componentes</h4><ul><li>CLP de linha industrial existente na planta</li><li>Sensores de temperatura e pressão por tanque</li><li>Servidor web com banco de dados</li><li>Acesso por navegador no computador e no celular</li></ul></div><div><h4>Rede e integração</h4><ul><li>CLP envia os dados pela rede para uma API web</li><li>API grava tudo em banco de dados relacional</li><li>Dashboard web com atualização automática</li><li>Leitura somente: não altera o programa do CLP</li></ul></div></div></details>
         <div class="proj-foot"><span>Em operação</span><a href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT!%20Quero%20conhecer%20o%20ConectaOT%20Cozimento." target="_blank" rel="noopener">Pedir demonstração ↗</a></div>
       </article>
     </div>
 
     
-    <div class="card glass cola-det">
-      <div class="cd-head"><span class="badge ok">● ConectaOT Cola · detalhes técnicos</span><h3>O que o sistema faz, por dentro</h3></div>
-      <div class="cd-grid">
-        <div><h4>Funções</h4><ul>
-          <li>Batelada por receita: resina, água e trigo em kg, tempo de mistura e velocidades de dispersão e mistura</li>
-          <li>Modos manual, semiautomático e automático, com dosagem manual limitada pela receita</li>
-          <li>Dosagem por pesagem com aproximação e pré-corte por ingrediente, reduzindo o desvio</li>
-          <li>Agitador com velocidade de dispersão no carregamento e de mistura no tempo definido</li>
-          <li>Descarga e transferência para dois reservatórios, com bombas para as passadeiras</li>
-          <li>Tara, esvaziar batedeira e confirmação do operador nas etapas críticas</li>
-          <li>Até 10 receitas editáveis na IHM, com versão e data de alteração</li>
-        </ul></div>
-        <div><h4>Rastreabilidade</h4><ul>
-          <li>Registro de cada batelada na CPU: número, receita e versão, início, término e modo</li>
-          <li>Previsto × registrado de cada ingrediente e tempo de mistura previsto × real</li>
-          <li>Destino da transferência e resultado: concluída, interrompida ou falha</li>
-          <li>Ocorrências do ciclo: desvio de dosagem, retomada, queda de energia, intervenção manual e etapa pulada</li>
-          <li>Últimas 50 bateladas na própria IHM, sem depender de PC ou servidor</li>
-          <li>Queda de energia: a batelada fica guardada e a IHM oferece retomar só o que faltava</li>
-          <li>Histórico de alarmes com reconhecimento e usuários com níveis de acesso</li>
-        </ul></div>
-        <div><h4>Componentes</h4><ul>
-          <li>CLP de linha industrial programado em SCL e LAD</li>
-          <li>IHM touch de 7" com 800 × 480 px</li>
-          <li>Balança da batedeira com sinal 4-20 mA</li>
-          <li>5 inversores de frequência: batedeira, rosca de trigo, bomba de transferência e 2 agitadores de reservatório</li>
-          <li>Válvulas solenoides de resina e água, rosca e vibrador de trigo</li>
-          <li>Painel com emergência, seletor e botões de início, passa estágio e manuais</li>
-        </ul></div>
-        <div><h4>Rede e integração</h4><ul>
-          <li>Ethernet industrial entre CLP e IHM</li>
-          <li>Modbus RTU com os inversores: referência de velocidade, corrente e diagnóstico</li>
-          <li>Status real dos motores pelo inversor, separando comandado de confirmado na IHM</li>
-          <li>Ponte para supervisório web e banco de dados, para acompanhar pelo navegador</li>
-          <li>Simulação offline completa para testar receitas e telas antes da partida</li>
-          <li>Documentação: memorial, especificação funcional e manual do usuário</li>
-        </ul></div>
-      </div>
-    </div>
 
     <h3 class="pgroup"><span>Projetos sob medida</span><small>Engenharia e software por projeto</small></h3>
     <div class="pgrid g2">
