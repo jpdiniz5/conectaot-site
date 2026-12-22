@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="js"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modelo: perfis de cliente</title>
+<!--
+MODELO "PERFIS" (saiu da página inicial em 22/12/2026)
+Cartões verticais que se abrem um por vez, cada um com um público, uma imagem e três benefícios.
+Avança sozinho a cada 6 s, com pausa, clique e teclado; no celular vira uma lista que abre.
+
+Para usar em outra página:
+1. Copie o CSS entre "INÍCIO/FIM DO CSS", a <section> e o <script>.
+2. Cada <article> é um perfil: cor de fundo em --bg, imagem, título e lista. Cabem de 3 a 5.
+3. Mantenha em #ctl um <i></i> para cada <article>.
+4. O tempo da troca é o "6s" em .ctl i.on::after.
+Imagens: largas (perto de 16:10), de preferência telas de sistema.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap">
+<style>
+/* base da página (no site já existe) */
+:root{--ink:#0B132B;--mut:#46586F;--blue:#1E7696;--sky:#5BC0DE;--pale:#E4EEF5;--pale2:#C8DCEA;--line:#D5E3ED;--org:#D97706;--ok:#157A46;--f:"Inter",system-ui,sans-serif;--d:"Plus Jakarta Sans","Inter",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace;--e:cubic-bezier(.2,.8,.2,1);color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}body{font:400 17px/1.6 var(--f);color:var(--ink);background:#F3F7FA}ul{list-style:none}
+h2,h3{font-family:var(--d);font-weight:800;line-height:1.12;letter-spacing:-.03em;text-wrap:balance}h2{font-size:clamp(30px,3.5vw,46px)}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}section{padding:clamp(64px,9vw,120px) 0}
+.head{max-width:800px;margin:0 auto clamp(32px,4vw,56px);text-align:center}.lead{color:var(--mut);font-size:clamp(17px,1.5vw,20px);max-width:58ch;margin:18px auto 0}
+/* INÍCIO DO CSS */
+.ac{display:flex;gap:16px;height:600px}
+.ac article{flex:1 1 0;min-width:0;border-radius:28px;overflow:hidden;position:relative;background:var(--bg);transition:flex-grow .9s var(--e);cursor:pointer}.ac article.on{flex-grow:3.6;cursor:default}
+.ac img{position:absolute;left:36px;top:36px;height:340px;width:auto;max-width:none;border-radius:14px;box-shadow:0 26px 60px -26px rgba(11,19,43,.7);transition:transform .9s var(--e)}.ac article:not(.on) img{transform:translateX(-12px) scale(.96)}
+.ac .tx{position:absolute;inset:auto 10px 10px;background:#fff;border-radius:20px;padding:22px 24px}.ac button{all:unset;cursor:pointer;font:800 21px/1.2 var(--d);letter-spacing:-.02em;display:block}.ac button::after{content:"";position:absolute;inset:0}.ac article.on button{font-size:27px}.ac button:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:6px}
+.ac ul{width:520px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s var(--e),opacity .3s}.ac article.on ul{max-height:320px;opacity:1;transition:max-height .9s var(--e),opacity .5s .4s}.ac li{color:var(--mut);padding:8px 0 0 26px;position:relative}.ac li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:6px;border:solid var(--ok);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}.ac li:first-child{margin-top:8px}
+.ctl{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:28px}.ctl i{width:26px;height:5px;border-radius:9px;background:#C3D2DE;overflow:hidden;transition:width .5s var(--e)}.ctl i.on{width:64px}.ctl i.on::after{content:"";display:block;height:100%;background:var(--ink);border-radius:9px;transform-origin:left;animation:pg 6s linear both}.ctl.pz i.on::after{animation-play-state:paused}.ctl button,.dots button.a{width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:0 0 0 1px var(--line);cursor:pointer;font-size:17px;line-height:1;color:var(--ink);transition:background .2s,transform .2s}.ctl button{margin-left:10px}.ctl button:hover,.dots button.a:hover{background:var(--sky)}.ctl button:active,.dots button.a:active{transform:scale(.94)}@keyframes pg{from{transform:scaleX(0)}}
+@media(max-width:1000px){.ac{flex-direction:column;height:auto}.ac article{flex:none;height:104px;transition:height .7s var(--e)}.ac article.on{height:530px}.ac article:not(.on) .tx{top:10px;display:flex;align-items:center}.ac ul{width:auto}.ac img{height:260px;left:24px;top:24px}.ac article:not(.on) img{opacity:0}}
+.ac article:not(.on) .tx{padding:18px 14px}.ac article:not(.on) button{font-size:17px}.ac article:not(.on) ul{visibility:hidden}
+@media(min-width:1001px) and (max-width:1180px){.ac article:not(.on) button{font-size:14.5px}}
+@media(max-width:1000px){.ac article:not(.on) .tx{padding:18px 24px}.ac article:not(.on) button{font-size:19px}.ac article:not(.on) h3{flex:0 0 100%}}
+@media(min-width:1001px) and (max-width:1180px){.ac ul{width:420px}}
+@media(prefers-reduced-motion:reduce){.ac *,.ctl *,.ctl i::after{animation:none!important;transition:none!important}}
+/* FIM DO CSS */
+</style></head><body>
+<section id="para-quem">
+<div class="w">
+<div class="head rv">
+<h2>Cada pessoa vê o que precisa para decidir</h2>
+<p class="lead">Da operação à diretoria, com a informação certa para cada um.</p>
+</div>
+<div class="ac" id="ac">
+<article style="--bg:#BFE3EF" class=on>
+<img src="../img/projetos/oee-final.webp" alt="Painel de eficiência industrial com OEE e motivos de parada" loading="lazy">
+<div class="tx">
+<h3 style="font-size:inherit">
+<button type="button" aria-expanded="true">Gestor de produção</button>
+</h3>
+<ul>
+<li>Produção por hora, turno e máquina, comparada com a meta</li>
+<li>Cada parada com início, fim e motivo</li>
+<li>OEE medido, não estimado</li>
+</ul>
+</div>
+</article>
+<article style="--bg:#1C2541">
+<img src="../img/projetos/plc.webp" alt="Programa de CLP em texto estruturado com monitoração online" loading="lazy">
+<div class="tx">
+<h3 style="font-size:inherit">
+<button type="button" aria-expanded="false">Manutenção e engenharia</button>
+</h3>
+<ul>
+<li>Programa novo ou migração de CLP antigo, com a lógica documentada</li>
+<li>Alarmes e parâmetros com histórico</li>
+<li>Partida assistida, no Brasil e no exterior</li>
+</ul>
+</div>
+</article>
+<article style="--bg:#C8DCEA">
+<img src="../img/projetos/classificadora.webp" alt="Painel da classificadora de toras" loading="lazy">
+<div class="tx">
+<h3 style="font-size:inherit">
+<button type="button" aria-expanded="false">Dono e diretoria</button>
+</h3>
+<ul>
+<li>Modernizar o controle costuma custar menos que trocar a máquina</li>
+<li>Escopo, prazo e valor por escrito antes de começar</li>
+<li>Os números da fábrica no celular</li>
+</ul>
+</div>
+</article>
+<article style="--bg:#F4D6B0">
+<img src="../img/projetos/lp-odo-pc.webp" alt="Exemplo de landing page para clínica odontológica, marca fictícia" loading="lazy">
+<div class="tx">
+<h3 style="font-size:inherit">
+<button type="button" aria-expanded="false">Profissionais e pequenos negócios</button>
+</h3>
+<ul>
+<li>Página própria, rápida no celular e pronta para o Google</li>
+<li>Agendamento online com confirmação e lembrete</li>
+<li>Fichas, checklists e ordens de serviço fora do papel</li>
+</ul>
+</div>
+</article>
+</div>
+<div class="ctl" id="ctl">
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<i>
+</i>
+<button type="button" id="pz" aria-label="Pausar">❚❚</button>
+</div>
+</div>
+</section>
+<script>
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// para quem: avança sozinho, com pausa
+const ac=$('#ac'),aa=$$('article',ac),ctl=$('#ctl'),ci=$$('i',ctl),pz=$('#pz');let ai=0,paused=rm;
+const setA=n=>{ai=n;aa.forEach((a,k)=>{a.classList.toggle('on',k===n);$('button',a).setAttribute('aria-expanded',k===n)});ci.forEach((d,k)=>d.classList.toggle('on',k===n))};
+const setP=v=>{paused=v;ctl.classList.toggle('pz',v);pz.textContent=v?'►':'❚❚';pz.setAttribute('aria-label',v?'Continuar':'Pausar')};
+aa.forEach((a,k)=>a.addEventListener('click',()=>{if(k!==ai)setA(k)}));pz.onclick=()=>setP(!paused);
+ctl.addEventListener('animationend',()=>setA((ai+1)%aa.length));setA(0);setP(paused);
+})();
+</script></body></html>
