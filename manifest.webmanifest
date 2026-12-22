@@ -15,7 +15,6 @@
   ],
   "shortcuts": [
     {"name": "Indústria", "url": "/industria"},
-    {"name": "Digital", "url": "/digital"},
-    {"name": "Falar no WhatsApp", "url": "https://wa.me/5549991208836"}
+    {"name": "Digital", "url": "/digital"}
   ]
 }
