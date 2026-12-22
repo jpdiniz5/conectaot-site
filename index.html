@@ -162,6 +162,13 @@ footer a:not(.brand){min-height:44px}.dots .d{height:44px;width:28px}.ct .ln a{d
 .q1{left:1%;top:-70px;width:246px;--r:-3deg;--dl:.4s;z-index:2}.q2{left:5%;top:165px;width:246px;--r:2deg;--dl:.6s;z-index:2}.q3{right:1%;top:-90px;width:246px;--r:2deg;--dl:.5s;z-index:2}.q4{right:4%;top:160px;width:246px;--r:-2deg;--dl:.7s;z-index:2}
 @media(max-width:1180px){.q2{left:0}.q4{right:0}}@media(max-width:1000px){.q1,.q3{display:none}.q2,.q4{width:222px}.q2{top:215px}.q4{top:90px}}
 @media(max-width:760px){.tls{border-radius:34px}.q4{display:none}.q2{left:auto;right:-8px;top:auto;bottom:16px;width:212px}.ps{left:0;right:auto;bottom:16px;background:#fff;box-shadow:0 0 0 1px var(--line)}}
+/* troca de telas: a nova cobre a antiga; nos balões, um sai antes de o outro entrar */
+.vs>.on{transition:opacity .3s .2s,transform .5s .2s var(--e)}
+.vs>:not(.on){transition:opacity .18s,transform .18s}
+.tls>*{background:#F7FAFC;}
+.tls>.on{z-index:2;opacity:1;transform:none;clip-path:inset(0);transition:clip-path .7s var(--e)}
+.tls>:not(.on){z-index:1;opacity:0;transform:none;clip-path:inset(100% 0 0);transition:opacity 0s .7s,clip-path 0s .7s}
+@media(prefers-reduced-motion:reduce){.vs>*,.brw .im img,.pp .im img{transition:none!important}}
 </style>
 <noscript><style>.mb,.dots,.ctl,.tb,.pdb,.pz0,[data-copy]{display:none!important}.bp[hidden]{display:grid;margin-top:20px}.cf{height:auto;display:grid;gap:20px}.cf a{position:relative;left:auto;margin:0 auto;height:min(520px,54vw)}.ac{flex-wrap:wrap;height:auto}.ac article,.ac article.on{flex:1 1 45%;height:600px}.ac article img{opacity:1!important;transform:none!important}.ac article ul{max-height:none;opacity:1;visibility:visible!important}.ac article .tx{top:auto!important;display:block!important}@media(max-width:1000px){.top .w{height:auto;flex-wrap:wrap;padding:14px 0}.nav{display:flex;position:static;order:9;flex:1 1 100%;flex-flow:row wrap;padding:0;box-shadow:none}.ac article,.ac article.on{flex:none;width:100%;height:530px}}@media(max-width:760px){.cf a{height:420px}}</style></noscript>
 </head>

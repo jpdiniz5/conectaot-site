@@ -179,6 +179,13 @@ footer a:not(.brand){min-height:44px}.dots .d{height:44px;width:28px}.ct .ln a{d
 @media(max-width:760px){.brw .ba span{left:70px;right:44px;font-size:12.5px}}
 .dots [data-c="1"]{margin-left:12px}.dots .a.pq{margin-left:4px!important}@media(max-width:359px){.dots{gap:2px}}
 @media(max-width:359px){.brw .ba span{left:60px;right:42px;font-size:11px}}
+/* troca de telas: a nova cobre a antiga; nos balões, um sai antes de o outro entrar */
+.vs>.on{transition:opacity .3s .2s,transform .5s .2s var(--e)}
+.vs>:not(.on){transition:opacity .18s,transform .18s}
+.brw .im img,.pp .im img{background:#fff;}
+.brw .im img.on,.pp .im img.on{z-index:2;opacity:1;transform:none;clip-path:inset(0);transition:clip-path .7s var(--e)}
+.brw .im img:not(.on),.pp .im img:not(.on){z-index:1;opacity:0;transform:none;clip-path:inset(100% 0 0);transition:opacity 0s .7s,clip-path 0s .7s}
+@media(prefers-reduced-motion:reduce){.vs>*,.brw .im img,.pp .im img{transition:none!important}}
 </style>
 <noscript><style>.mb,.dots,.ctl,.tb,.pdb,.pz0,[data-copy]{display:none!important}.bp[hidden]{display:grid;margin-top:20px}.cf{height:auto;display:grid;gap:20px}.cf a{position:relative;left:auto;margin:0 auto;height:min(520px,54vw)}.ac{flex-wrap:wrap;height:auto}.ac article,.ac article.on{flex:1 1 45%;height:600px}.ac article img{opacity:1!important;transform:none!important}.ac article ul{max-height:none;opacity:1;visibility:visible!important}.ac article .tx{top:auto!important;display:block!important}@media(max-width:1000px){.top .w{height:auto;flex-wrap:wrap;padding:14px 0}.nav{display:flex;position:static;order:9;flex:1 1 100%;flex-flow:row wrap;padding:0;box-shadow:none}.ac article,.ac article.on{flex:none;width:100%;height:530px}}@media(max-width:760px){.cf a{height:420px}}</style></noscript>
 </head>
