@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supervisório para Cozimento de Toras | ConectaOT Cozimento</title>
+<meta name="description" content="Sistema para tanques de cozimento de toras: temperatura e pressão em tempo real, receita por tipo de tora e histórico de cada ciclo, no computador e no celular.">
+<meta property="og:site_name" content="ConectaOT">
+<meta property="og:title" content="Supervisório para Cozimento de Toras | ConectaOT Cozimento">
+<meta property="og:description" content="Sistema para tanques de cozimento de toras: temperatura e pressão em tempo real, receita por tipo de tora e histórico de cada ciclo, no computador e no celular.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://www.conectaot.com.br/brand/og-conectaot.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://www.conectaot.com.br/cozimento-de-toras">
+<meta property="og:url" content="https://www.conectaot.com.br/cozimento-de-toras">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="/brand/conectaot-icone.svg">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/brand/app-180.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "ConectaOT Cozimento: supervisório de cozimento de toras", "description": "Sistema para tanques de cozimento de toras: temperatura e pressão em tempo real, receita por tipo de tora e histórico de cada ciclo, no computador e no celular.", "url": "https://www.conectaot.com.br/cozimento-de-toras", "serviceType": "supervisório de cozimento de toras", "areaServed": [{"@type": "City", "name": "Caçador"}, {"@type": "State", "name": "Santa Catarina"}, {"@type": "Country", "name": "Brasil"}], "provider": {"@type": "ProfessionalService", "name": "ConectaOT", "url": "https://www.conectaot.com.br/", "telephone": "+55-49-99120-8836", "email": "contato@conectaot.com.br", "address": {"@type": "PostalAddress", "addressLocality": "Caçador", "addressRegion": "SC", "addressCountry": "BR"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.conectaot.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Indústria", "item": "https://www.conectaot.com.br/industria"}, {"@type": "ListItem", "position": 3, "name": "ConectaOT Cozimento", "item": "https://www.conectaot.com.br/cozimento-de-toras"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<style>
+:root{--ink:#0B132B;--mut:#46586F;--blue:#1E7696;--sky:#5BC0DE;--pale:#E4EEF5;--pale2:#C8DCEA;--line:#D5E3ED;--org:#D97706;--ok:#157A46;--f:"Inter",system-ui,sans-serif;--d:"Plus Jakarta Sans","Inter",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace;--e:cubic-bezier(.2,.8,.2,1);color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:#F3F7FA;color:var(--ink);font:400 17px/1.6 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}a{color:inherit}h1,h2,h3,p,ul,figure{margin:0}ul{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--d);font-weight:800;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(30px,3.5vw,46px)}.w{width:min(1240px,100% - 40px);margin-inline:auto}section{padding:clamp(64px,9vw,120px) 0}
+.lead{color:var(--mut);font-size:clamp(17px,1.5vw,20px);max-width:58ch;margin-top:18px;text-wrap:pretty}
+.head{max-width:800px;margin:0 auto clamp(32px,4vw,56px);text-align:center}.head .lead{margin-inline:auto}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap;transition:transform .2s var(--e),background .2s,box-shadow .2s}
+.bt:hover{transform:translateY(-2px)}.bt:active{transform:scale(.97)}.bt i{font-style:normal;transition:transform .2s var(--e)}.bt:hover i{transform:translateX(4px)}
+.b1{background:var(--sky);color:var(--ink)}.b1:hover{background:#78CCE6;box-shadow:0 12px 26px -12px #1E7696}.b2{box-shadow:inset 0 0 0 1.5px var(--line)}.b2:hover{background:var(--pale)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
+.skip{position:absolute;left:-999px}.skip:focus{left:20px;top:12px;z-index:99;background:#fff;padding:12px}
+/* topo */
+.top{position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .25s}.top.rol{box-shadow:0 1px 0 var(--line)}
+.top .w{display:flex;align-items:center;gap:28px;height:76px}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 21px var(--d);letter-spacing:-.02em}.brand b{color:var(--blue)}.top .bt{gap:0}.lg{width:38px;height:38px;flex:none}
+.nav{display:flex;gap:4px;margin-right:auto}.nav>a,.nav summary{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:500;font-size:16px;cursor:pointer;list-style:none}.nav summary::-webkit-details-marker{display:none}.nav>a:hover,.nav summary:hover{background:var(--pale)}
+.nav details{position:relative}.nav summary::after{content:"";display:inline-block;width:7px;height:7px;border:solid;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg);margin-left:9px;transition:transform .2s}.nav details[open] summary::after{transform:rotate(225deg)}
+.drop{position:absolute;top:calc(100% + 10px);left:0;width:350px;background:#fff;border-radius:20px;padding:10px;box-shadow:0 0 0 1px var(--line),0 28px 60px -24px rgba(11,19,43,.4);animation:dp .25s var(--e)}.drop a{display:block;text-decoration:none;padding:12px 14px;border-radius:12px;font-weight:600;line-height:1.35}.drop a:hover{background:var(--pale)}.drop span{display:block;font-weight:400;font-size:14.5px;color:var(--mut)}.dg{display:block;padding:12px 14px 2px;font:600 14px/1.3 var(--f);color:#17607B}@keyframes dp{from{opacity:0;transform:translateY(-8px)}}
+.mb{display:none;flex:none;width:46px;height:46px;border:0;border-radius:50%;background:var(--pale);cursor:pointer;padding:0}.mb svg{width:22px;margin:auto;display:block}.top .bt{min-height:46px;padding:0 20px;font-size:16px}
+/* hero */
+.hero{padding:clamp(40px,5vw,64px) 0 0;position:relative;overflow:hidden;background:#F7FAFC;isolation:isolate}
+.au{--p:calc(76.7vw + 105px);position:absolute;inset:-30% -20%;z-index:-1;overflow:hidden;-webkit-mask:radial-gradient(ellipse at 88% 25%,#000 10%,transparent 68%);mask:radial-gradient(ellipse at 88% 25%,#000 10%,transparent 68%)}.au::before{content:"";position:absolute;inset:0 0 0 calc(var(--p)*-1.0353);background:repeating-linear-gradient(105deg,transparent 0 calc(var(--p)*.26),rgba(91,192,222,.7) calc(var(--p)*.41),rgba(168,214,236,.9) calc(var(--p)*.56),transparent calc(var(--p)*.78) var(--p));filter:blur(34px);animation:au 17s linear infinite}@keyframes au{to{transform:translateX(calc(var(--p)*1.0353))}}
+.hero .tt{text-align:center;position:relative;z-index:2}h1{font-size:clamp(38px,4.6vw,64px);line-height:1.1;letter-spacing:-.035em;max-width:24ch;margin-inline:auto}.hero .lead{margin-inline:auto;max-width:44ch}
+.nao{position:relative;white-space:nowrap;color:var(--blue)}.nao svg{position:absolute;left:-2%;bottom:-.14em;width:104%;height:.24em;overflow:visible}.nao path{stroke:var(--org);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:320;animation:dr .9s .7s var(--e) both}@keyframes dr{from{stroke-dashoffset:320}to{stroke-dashoffset:0}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.hero .cta{justify-content:center}
+.st{display:inline-flex;align-items:center;gap:7px;font-weight:600;font-size:14px;color:var(--ok);white-space:nowrap}.st::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor;flex:none}
+.cd{background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 0 0 1px rgba(11,19,43,.04),0 22px 44px -20px rgba(11,19,43,.38);font-size:15px;line-height:1.4}.cd strong{font-family:var(--d);font-size:16.5px;display:block}
+/* soluções */
+.sol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.sc{display:flex;flex-direction:column;border-radius:32px;background:#fff;padding:36px;text-decoration:none;transition:transform .4s var(--e),box-shadow .4s}.sc:hover{transform:translateY(-6px);box-shadow:0 34px 60px -40px rgba(11,19,43,.45)}.sc h3{font-size:27px}.sc p{color:var(--mut);margin:12px 0 16px;max-width:46ch}
+.tgs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.tgs span{background:var(--pale);color:#155A74;border-radius:99px;padding:5px 13px;font-size:14.5px;font-weight:600}
+.sc figure{margin-top:26px;border-radius:24px;overflow:hidden;position:relative;aspect-ratio:1.62;background:var(--bg)}.sc figure>img{position:absolute;left:9%;top:13%;width:118%;max-width:none;border-radius:14px;box-shadow:0 26px 50px -22px rgba(11,19,43,.6);transition:transform .9s var(--e)}.sc:hover figure>img{transform:scale(1.04) translateX(-2%)}
+.ov{position:absolute;z-index:2;transition:transform .7s var(--e)}.o3{right:5%;bottom:8%}.sc:hover .ov{transform:translateY(-8px)}.sc:hover .o3{transform:translateY(6px)}.ov b{font:800 24px var(--d);letter-spacing:-.03em;display:block}.ov small{font-size:14px;color:var(--mut)}
+/* cartão largo */
+.sc.wd{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,4vw,60px);align-items:center}.sc.wd figure{margin:0;aspect-ratio:1.5;background:#EDF2F6}.sc.wd figure>img,.sc.wd:hover figure>img{left:0;top:0;width:100%;height:100%;object-fit:cover;border-radius:0;box-shadow:none}.sc.wd:hover figure>img{transform:scale(1.05)}.nw{display:inline-block;background:var(--org);background:#F4D6B0;color:#5E3200;font-weight:600;font-size:14.5px;border-radius:99px;padding:4px 13px;margin-bottom:14px}.sc.wd h3{font-size:clamp(27px,2.8vw,38px)}
+/* final */
+.end{padding:0 0 clamp(48px,6vw,80px)}.end .w>div{background:#1C2541;color:#fff;border-radius:40px;padding:clamp(40px,7vw,96px) clamp(24px,6vw,88px);position:relative;overflow:hidden}.end h2{font-size:clamp(34px,5vw,64px);max-width:15ch;position:relative}.end p{color:#C3D0DF;margin-top:18px;max-width:46ch;position:relative}.end .cta{position:relative}.end .b2{box-shadow:inset 0 0 0 1.5px #4A5B80}.end .b2:hover{background:#1C2541}.end .big{position:absolute;right:-40px;top:50%;width:min(46%,520px);transform:translateY(-50%)}.end .coil{transform-origin:62px 44px;animation:co 3s ease-in-out infinite}@keyframes co{50%{opacity:.45}}
+footer{background:#0B132B;color:#fff;padding:64px 0 110px}footer .w{display:grid;grid-template-columns:1.4fr 1fr 1.15fr .8fr 1.25fr;gap:32px}footer h3{font-size:16px;letter-spacing:0;margin-bottom:8px}footer .brand b{color:var(--sky)}footer a:not(.brand){display:flex;align-items:center;min-height:40px;text-decoration:none;color:#B9C7D8}footer a:not(.brand):hover{color:#fff;text-decoration:underline}footer p{color:#B9C7D8;margin-top:14px;max-width:32ch}footer small{grid-column:1/-1;color:#B9C7D8;font-size:14.5px;border-top:1px solid #22305A;padding-top:24px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#25D366;color:#08351A;display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(11,19,43,.6);transition:transform .2s var(--e)}.wa:hover{transform:scale(1.07)}.wa svg{width:30px}
+/* entrada ao rolar */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s var(--e),transform .8s var(--e);transition-delay:calc(var(--n,0)*90ms)}.js .rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:12px 20px 24px;box-shadow:0 30px 40px -20px rgba(11,19,43,.3);margin:0;max-height:calc(100dvh - 76px);overflow:auto}.nav.open{display:flex}.drop{position:static;width:auto;box-shadow:none;padding:0 0 0 8px}.mb{display:block}.brand{margin-right:auto}.top .w{gap:10px}
+footer .w{grid-template-columns:1fr 1fr}.end .big{opacity:.22}
+}
+@media(max-width:760px){.sc.wd{grid-template-columns:minmax(0,1fr)}.sc.wd figure{aspect-ratio:1.1}.sol{grid-template-columns:minmax(0,1fr)}.sc{padding:26px 22px 22px}.sc figure{aspect-ratio:1.15}.sc figure>img{width:170%}.ov{transform:scale(.88);transform-origin:right}
+.lgw{display:none}
+.cta .bt{flex:1 1 100%}.top .bt{gap:0;padding:0 16px;font-size:15px}.brand{font-size:18px}.lg{width:34px;height:34px}footer .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:380px){.top .bt{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.pg h1{font-size:clamp(36px,4.3vw,60px)}.pg .hero .lead{max-width:56ch}
+/* produtos no menu e em cartões */
+.brand{min-height:44px}.nav [aria-current],.nav .at summary{color:#17607B}.drop .td{color:#17607B;margin-top:6px;border-radius:0 0 12px 12px;border-top:1px solid var(--line)}
+@media(min-width:1001px){.drop{max-height:calc(100dvh - 96px);overflow:auto}}@media(max-width:1000px){.nav{overscroll-behavior:contain}}@media(min-width:1001px) and (max-width:1180px){.top .w{gap:18px}.nav{gap:0}.nav>a,.nav summary{padding:10px 11px}}
+/* produtos */
+.sc.pr{padding:36px}.sc.pr:hover{transform:none;box-shadow:none}.sc.pr .pz0{all:unset;cursor:zoom-in;position:absolute;inset:0;z-index:1}.sc.pr .pz0:focus-visible{outline:3px solid var(--blue);outline-offset:-6px;border-radius:24px}.sc.pr figure{margin:0 0 28px}.ac2{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:8px}.ac2 .bt{min-height:48px;padding:0 22px;font-size:16px;border:0;font-family:inherit;cursor:pointer;color:var(--ink)}.ac2 .b2{background:none}.stt{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}.prc{font:800 26px var(--d);letter-spacing:-.03em;color:var(--ink)!important;margin:0 0 14px!important}.prc small{font:400 16px var(--f);color:var(--mut);letter-spacing:0}
+dialog{border:0;padding:0;color:var(--ink)}dialog::backdrop{background:rgba(11,19,43,.72)}dialog[open]{animation:dp .35s var(--e)}.pm{border-radius:28px;width:min(980px,calc(100% - 32px));max-height:88dvh;background:#fff}.pm header{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 28px;border-bottom:1px solid var(--line)}.pm header h3{font-size:25px}.x{width:46px;height:46px;flex:none;border:0;border-radius:50%;background:var(--pale);font-size:24px;line-height:1;cursor:pointer;color:var(--ink)}.cd-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;padding:28px}.cd-grid h4{font:700 18px var(--d);margin:0 0 10px}.cd-grid li{color:var(--mut);font-size:16px;line-height:1.5;padding:7px 0 7px 18px;position:relative}.cd-grid li::before{content:"";position:absolute;left:0;top:17px;width:7px;height:7px;border-radius:50%;background:var(--sky)}
+.zm{background:none;max-width:96vw;max-height:94dvh;overflow:auto;border-radius:16px}.zm img{max-width:94vw;max-height:92dvh;cursor:zoom-in;border-radius:16px}.zm.g img{max-width:none;max-height:none;cursor:zoom-out}.zm .x{position:fixed;right:18px;top:18px;background:#fff}
+.sc.pr.wd figure{order:2;margin:0}.sc.pr p:not(.prc){max-width:60ch;margin-top:0}@media(min-width:1001px) and (max-width:1180px){.ac2 .bt{padding:0 16px;font-size:15px}}.sc.pr .nw{margin:-4px 0 -4px 6px;padding:1px 11px;vertical-align:middle;letter-spacing:0;line-height:1.5}.sc.pr .ac2{align-items:flex-start}.js .rv[id]{transform:none}
+/* índice e faixa */
+.au::before{animation:none}.pg .hero{padding-bottom:clamp(40px,5vw,64px);border-bottom:1px solid var(--line)}.ixp{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:36px auto 0;max-width:1000px}.ixp a{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 22px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--line);text-decoration:none;transition:background .2s}.ixp a:hover{background:var(--pale)}.ixp b{font:700 16.5px var(--d);letter-spacing:-.01em}
+.cb{background:var(--sky);border-radius:40px;padding:clamp(28px,4vw,56px);display:flex;flex-wrap:wrap;gap:24px 40px;justify-content:space-between;align-items:center}.cb h2{font-size:clamp(28px,3vw,40px)}.cb p{margin-top:10px}.cb .cta{margin:0}
+@media(max-width:760px){.sc.pr.wd figure{order:0;margin-bottom:24px;aspect-ratio:1.15}.sc.pr.wd{gap:0}.sc.pr{padding:22px}.ac2 .bt{flex:1 1 100%}.cd-grid{grid-template-columns:minmax(0,1fr)}.ixp{gap:10px}.ixp a{width:100%;justify-content:space-between;padding:8px 18px}.cb{border-radius:30px}}
+html:has(dialog[open]){overflow:hidden;scrollbar-gutter:stable}
+.off .au::before,.off .coil{animation-play-state:paused!important}
+@media(max-width:400px){.end .bt,.cb .bt{padding:0 12px;font-size:15px}}
+.end :focus-visible,footer :focus-visible{outline-color:#fff}
+footer a:not(.brand){min-height:44px}
+.hero>.w{position:relative}
+.pz .au::before{animation-play-state:paused}
+
+/* páginas de serviço */
+.mg{display:block;margin-bottom:14px;font-size:15px;color:var(--mut)}.mg a{display:inline-flex;align-items:center;min-height:44px;color:#17607B}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:start}.duo h2{font-size:clamp(28px,3vw,40px)}.duo p{color:var(--mut);margin-top:14px;max-width:62ch}.duo p:first-child{margin-top:0}
+.alt{background:#fff}.ck li{position:relative;padding:12px 0 12px 32px;border-bottom:1px solid var(--line);color:var(--mut)}.ck li b{color:var(--ink);display:block}.ck li::before{content:"";position:absolute;left:4px;top:20px;width:11px;height:6px;border:solid var(--blue);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.ps1{counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.ps1 li{background:#fff;border-radius:26px;padding:26px}.ps1 b{display:block;font:800 20px/1.25 var(--d);margin:8px 0}.ps1 i{font:500 17px var(--m);color:#17607B}.ps1 p{color:var(--mut);font-size:16px}
+.tela{border-radius:28px;overflow:hidden;box-shadow:0 0 0 1px var(--line),0 34px 60px -40px rgba(11,19,43,.5)}.tela figcaption{background:#fff;color:var(--mut);font-size:15px;padding:12px 20px}
+.fq2{max-width:860px;margin:auto}.fq2 details{background:#fff;border-radius:20px;margin-bottom:12px}.fq2 summary{cursor:pointer;font:700 18px/1.4 var(--d);padding:20px 24px}.fq2 p{padding:0 24px 22px;color:var(--mut)}
+.lk{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.lk a{display:inline-flex;align-items:center;text-align:center;min-height:48px;padding:8px 20px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px var(--line);text-decoration:none;font-weight:600}.lk a:hover{background:var(--pale)}
+@media(max-width:1000px){.ps1{grid-template-columns:1fr 1fr}}@media(max-width:760px){.duo,.ps1{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body class="pg">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top" id="top"><div class="w">
+<a class="brand" href="/" aria-label="ConectaOT, início"><svg class="lg" viewBox="0 0 88 88" fill="none" aria-hidden="true"><rect width="88" height="88" rx="20" fill="#0B132B"/><path d="M14 44H30M30 30V58M40 30V58M40 44H50" stroke="#F4F6FA" stroke-width="6" stroke-linecap="round"/><path d="M58 30A16 16 0 0 0 58 58M66 30A16 16 0 0 1 66 58" stroke="#5BC0DE" stroke-width="6" stroke-linecap="round"/><circle cx="62" cy="44" r="5" fill="#F59E0B"/></svg><span>Conecta<b>OT</b></span></a>
+<nav class="nav" id="nav" aria-label="Principal">
+<details ><summary>Produtos</summary><div class="drop"><b class="dg">Indústria</b><a href="/produtos#cozimento">ConectaOT Cozimento<span>Cozimento de toras em uma tela só</span></a><a href="/produtos#cola">ConectaOT Cola<span>Automação da cozinha de cola</span></a><b class="dg">Digital</b><a href="/produtos#manejo">Manejo Florestal<span>App para produtores de pinus</span></a><a href="/produtos#conecta-etica">Conecta Ética<span>Canal de denúncias para empresas</span></a><a href="/produtos#agenda-saude">Agenda Saúde<span>Agendamento online, em desenvolvimento</span></a><a class="td" href="/produtos">Ver todos os produtos</a></div></details>
+<a href="/industria">Indústria</a><a href="/digital">Digital</a><a href="#contato">Contato</a></nav>
+<a class="bt b1" href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT!%20Vim%20pelo%20site." target="_blank" rel="noopener"><span class="lgw">Falar no&nbsp;</span>WhatsApp</a>
+<button class="mb" id="mb" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></header>
+<main id="conteudo">
+<section class="hero"><div class="au" aria-hidden="true"></div><div class="w"><div class="tt"><nav class="mg" aria-label="Você está em"><a href="/">Início</a> / <a href="/industria">Indústria</a> / ConectaOT Cozimento</nav><h1>Todos os tanques de cozimento de toras em uma tela</h1><p class="lead">Temperatura, pressão, receita e etapa de cada tanque em tempo real, com o histórico de todos os ciclos.</p><div class="cta"><a class="bt b1" href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20ConectaOT%20Cozimento." target="_blank" rel="noopener">Pedir diagnóstico gratuito <i>→</i></a><a class="bt b2" style="background:#fff" href="#como-funciona">Como funciona</a></div></div></div></section>
+<section><div class="w duo"><div><h2>Por que registrar o cozimento</h2><p>O cozimento define como a tora vai se comportar no torno. Quando a lâmina sai ruim, a primeira pergunta é: essa tora cozinhou quanto tempo, e a que temperatura?</p><p>Sem registro, a resposta é um palpite. Com ele, você abre o ciclo e vê a temperatura inicial, média e final, o tempo e quem operou.</p></div><ul class="ck"><li><b>Tempo real</b>temperatura, pressão de entrada e saída e etapa de cada tanque</li><li><b>Receitas</b>tempo e temperatura por tipo de tora</li><li><b>Registro de cada ciclo</b>tanque, turno, peso, etiqueta, receita e operador</li><li><b>Cancelamento com motivo</b>parada mecânica, falta de toras e outros</li><li><b>Histórico com filtro</b>por tanque e por resultado</li></ul></div></section>
+<section class="alt" id="como-funciona"><div class="w duo" style="align-items:center"><figure class="tela"><img src="/img/projetos/cozimento.webp" alt="Supervisório web do cozimento de toras com os tanques e suas temperaturas" loading="lazy" width="1920" height="1200" style="height:auto;width:100%"><figcaption>Tela do ConectaOT Cozimento, com dados de demonstração</figcaption></figure><div><h2>Como funciona na fábrica</h2><p>O CLP que já controla os tanques envia os dados pela rede para um servidor, que grava tudo em banco de dados.</p><p>A tela abre no navegador do computador ou do celular e se atualiza sozinha.</p><p>A coleta é só de leitura: o programa que controla os tanques continua o mesmo.</p></div></div></section>
+<section><div class="w"><div class="head"><h2>Do primeiro contato ao uso</h2></div><ol class="ps1" style="list-style:none;padding:0;margin:0"><li><i>10</i><b>Levantamento</b><p>Quantidade de tanques, sensores e modelo do CLP.</p></li><li><i>20</i><b>Ligação</b><p>Envio dos dados do CLP para o servidor.</p></li><li><i>30</i><b>Conferência</b><p>Leitura da tela comparada com o termômetro do tanque.</p></li><li><i>40</i><b>Uso</b><p>Treinamento de operação e dos relatórios.</p></li></ol></div></section>
+<section class="alt"><div class="w"><div class="head"><h2>Dúvidas comuns</h2></div><div class="fq2"><details style="background:#F3F7FA"><summary>Funciona com tanque aquecido a vapor ou a água quente?</summary><p>Sim. O que importa é ter a temperatura medida em cada tanque. Se faltar sensor, ele entra no levantamento.</p></details><details style="background:#F3F7FA"><summary>Quantos tanques posso acompanhar?</summary><p>A tela mostra todos os tanques da planta. A licença é por planta, não por tanque.</p></details><details style="background:#F3F7FA"><summary>Preciso trocar o CLP?</summary><p>Normalmente não. Confirmamos com o modelo em mãos.</p></details></div></div></section>
+<section><div class="w"><div class="cb"><div><h2>Conte o que a máquina está fazendo</h2><p>Mande foto do painel ou um vídeo curto pelo WhatsApp. A primeira análise é gratuita.</p></div><div class="cta"><a class="bt" style="background:var(--ink);color:#fff" href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT%21%20Vim%20pelo%20site%20e%20quero%20falar%20sobre%20ConectaOT%20Cozimento." target="_blank" rel="noopener">Falar no WhatsApp</a></div></div>
+<div class="head" style="margin:56px auto 24px"><h2 style="font-size:26px">Veja também</h2></div><div class="lk"><a href="/automacao-industria-da-madeira">Automação para a indústria da madeira</a><a href="/automacao-cozinha-de-cola">ConectaOT Cola</a><a href="/coleta-de-dados-de-maquinas-oee">Coleta de dados de máquinas e OEE</a><a href="/industria">Tudo de Indústria</a></div></div></section>
+</main>
+<footer><div class="w"><div><a class="brand" href="/"><svg class="lg" viewBox="0 0 88 88" fill="none" aria-hidden="true"><rect width="88" height="88" rx="20" fill="#0B132B"/><path d="M14 44H30M30 30V58M40 30V58M40 44H50" stroke="#F4F6FA" stroke-width="6" stroke-linecap="round"/><path d="M58 30A16 16 0 0 0 58 58M66 30A16 16 0 0 1 66 58" stroke="#5BC0DE" stroke-width="6" stroke-linecap="round"/><circle cx="62" cy="44" r="5" fill="#F59E0B"/></svg><span>Conecta<b>OT</b></span></a><p>Automação, dados e software. Caçador, Santa Catarina.</p></div>
+<div><h3>Produtos</h3><a href="/cozimento-de-toras">ConectaOT Cozimento</a><a href="/automacao-cozinha-de-cola">ConectaOT Cola</a><a href="/app-manejo-florestal-pinus">Manejo Florestal</a><a href="/produtos#conecta-etica">Conecta Ética</a><a href="/produtos#agenda-saude">Agenda Saúde</a></div>
+<div><h3>Serviços</h3><a href="/programacao-de-clp">Programação de CLP</a><a href="/retrofit-de-maquinas">Retrofit de máquinas</a><a href="/coleta-de-dados-de-maquinas-oee">Coleta de dados e OEE</a><a href="/automacao-industria-da-madeira">Indústria da madeira</a></div>
+<div><h3>Site</h3><a href="/">Início</a><a href="/industria">Indústria</a><a href="/digital">Digital</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos de uso</a></div>
+<div><h3>Contato</h3><a href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT!%20Vim%20pelo%20site." target="_blank" rel="noopener">(49) 99120-8836</a><a href="mailto:contato@conectaot.com.br">contato@conectaot.com.br</a></div>
+<small>© <span id="yr">2026</span> ConectaOT. Painéis exibidos com dados de demonstração.</small></div></footer>
+<a class="wa" href="https://wa.me/5549991208836?text=Ol%C3%A1%2C%20ConectaOT!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+<dialog class="pm" id="pm" aria-labelledby="pmT"><header><h3 id="pmT"></h3><button type="button" class="x" aria-label="Fechar">×</button></header><div id="pmB"></div></dialog>
+<dialog class="zm" id="zm" aria-label="Imagem ampliada"><button type="button" class="x" aria-label="Fechar">×</button><img alt=""></dialog>
+<script>
+(()=>{const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+const top=$('#top'),nav=$('#nav'),mb=$('#mb'),dd=$('details',nav);
+const sc=()=>top.classList.toggle('rol',scrollY>8);addEventListener('scroll',sc,{passive:true});sc();
+const shut=()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false');dd.open=false};
+mb.onclick=()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o);if(o)$('summary',nav).focus({preventScroll:true})};
+$$('a',nav).forEach(a=>a.addEventListener('click',shut));
+document.addEventListener('click',e=>{if(!top.contains(e.target))shut();else if(!dd.contains(e.target))dd.open=false});
+addEventListener('keydown',e=>{if(e.key==='Escape'){const m=nav.classList.contains('open'),i=nav.contains(document.activeElement);shut();if(i)(m?mb:$('summary',dd)).focus()}});
+// janelas
+const pm=$('#pm'),zm=$('#zm'),zi=$('img',zm);
+$$('.pdb').forEach(b=>b.onclick=()=>{$('#pmT').textContent=$('h3',b.closest('.proj')).firstChild.textContent.trim();$('#pmB').replaceChildren(b.nextElementSibling.content.cloneNode(true));pm.showModal();pm.scrollTop=0});
+$$('[data-full]').forEach(b=>b.onclick=()=>{zm.classList.remove('g');zi.src=b.dataset.full;zi.alt=$('img',b.parentNode).alt;zm.showModal()});zi.onclick=()=>zm.classList.toggle('g');
+[pm,zm].forEach(d=>{$('.x',d).onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()})});
+if(rm)return;
+document.documentElement.classList.add('js');
+const vo=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{rootMargin:'150px'});$$('main>section').forEach(s=>vo.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.classList.add('in')}),{threshold:.12});$$('.rv').forEach(e=>io.observe(e));
+})();
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
